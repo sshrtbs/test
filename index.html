@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="シンプルな自己紹介ページのサンプルです。">
+  <title>わたしのページ</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #162a24;
+      background: #f0f5ef;
+    }
+
+    body {
+      display: grid;
+      min-height: 100svh;
+      margin: 0;
+      padding: 1.25rem;
+      box-sizing: border-box;
+      align-items: center;
+      justify-items: center;
+    }
+
+    main {
+      box-sizing: border-box;
+      width: min(100%, 38rem);
+      padding: clamp(1.5rem, 7vw, 3.5rem);
+      border: 1px solid #d4e0d6;
+      border-top: 4px solid #2b654e;
+      border-radius: 1rem;
+      background: #fff;
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.65rem, 5vw, 2.5rem);
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0;
+      color: #3e534a;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>わたしのページ</h1>
+    <p>はじめまして。ここでは、日々の学びや作ったものを紹介します。</p>
+  </main>
+</body>
+</html>
